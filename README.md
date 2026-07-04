@@ -87,13 +87,7 @@ http://localhost:3000
 
 ---
 
-## 📸 Preview
 
-Project screenshot:
-
-![Preview](/public/screenshot-for-readme.png)
-
----
 
 ## 📄 License
 
