@@ -1,42 +1,100 @@
-<h1 align="center">✨ SaaS Code Editor - Next.js 15 ✨</h1>
+<h1 align="center">🚀 Code Craft - SaaS Online Code Editor</h1>
 
-![Demo App](/public/screenshot-for-readme.png)
+<p align="center">
+A modern SaaS-based online code editor built with Next.js 15, Convex, Clerk, TypeScript, and Tailwind CSS.
+</p>
 
-[Watch Full Tutorial on Youtube](https://youtu.be/fGkRQgf6Scw)
+![Project Screenshot](/public/screenshot-for-readme.png)
 
-Highlights:
+## ✨ Features
 
-- 🚀 Tech stack: Next.js 15 + Convex + Clerk + TypeScript
-- 💻 Online IDE with multi-language support (10 languages)
-- 🎨 Customizable experience with 5 VSCode themes
-- ✨ Smart output handling with Success & Error states
-- 💎 Flexible pricing with Free & Pro plans
-- 🤝 Community-driven code sharing system
-- 🔍 Advanced filtering & search capabilities
-- 👤 Personal profile with execution history tracking
-- 📊 Comprehensive statistics dashboard
-- ⚙️ Customizable font size controls
-- 🔗 Webhook integration support
-- 🌟 Professional deployment walkthrough
+- 🔐 Secure authentication using Clerk
+- 💻 Online code editor with multi-language support
+- 🎨 Multiple VS Code-inspired editor themes
+- ⚡ Real-time code execution
+- 📜 Code execution history
+- 👤 User profile dashboard
+- 🌍 Community code sharing
+- 🔍 Search and filtering
+- 📊 Statistics dashboard
+- 📱 Responsive design
+- ☁️ Convex backend integration
 
-### Setup .env file
+---
 
-```js
+## 🛠 Tech Stack
+
+- Next.js 15
+- TypeScript
+- Tailwind CSS
+- Convex
+- Clerk Authentication
+- Monaco Editor
+
+---
+
+## 📂 Environment Variables
+
+Create a `.env.local` file and add:
+
+```env
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
 CONVEX_DEPLOYMENT=
 NEXT_PUBLIC_CONVEX_URL=
 ```
 
-### Add these env to Convex Dashboard
+For Convex Dashboard, add:
 
-```js
+```env
 CLERK_WEBHOOK_SECRET=
 LEMON_SQUEEZY_WEBHOOK_SECRET=
 ```
 
-### Run the app
+---
 
-```shell
+## 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YashGrade/code-craft.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run Convex
+
+```bash
+npx convex dev
+```
+
+Start the development server
+
+```bash
 npm run dev
 ```
+
+Open:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📸 Preview
+
+Project screenshot:
+
+![Preview](/public/screenshot-for-readme.png)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
